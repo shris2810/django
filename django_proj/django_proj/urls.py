@@ -14,9 +14,6 @@ Including another URLconf
     1. Import the include() function: from django.urls import include, path
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
-# Username (leave blank to use 'shres'): srishti
-# Email address: shresht2810@gmail.com
-# pswd : 321
 
 from django.contrib import admin
 from django.contrib.auth import views as auth_views
